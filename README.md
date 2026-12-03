@@ -17,7 +17,7 @@ Explore the project files below:
 - 📊 **Power BI Dashboard:** [Download Dashboard](StarBucks-Analysis.pbit)
 - ☕ **Beverage Dataset:** [starbucks.csv](starbucks.csv)
 - 🌍 **Global Store Dataset:** [directory.csv](directory.csv)
-- 🖼️ **Dashboard Preview:** [View Dashboard](starbucks.jpeg)
+- 🖼️ **Dashboard Preview:** [View Dashboard](StarBucks_Analysis_DashBoard.png)
 
 ## 🎯 Project Objectives
 
