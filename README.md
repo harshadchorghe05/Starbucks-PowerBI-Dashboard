@@ -14,7 +14,7 @@ It helps users understand beverage nutrition, compare different beverage categor
 
 Explore the project files below:
 
-- 📊 **Power BI Dashboard:** [Download PBIX File](Starbucks.pbix)
+- 📊 **Power BI Dashboard:** [Download PBIX File](https://github.com/harshadchorghe05/Starbucks-PowerBI-Dashboard/blob/main/StarBucks-Analysis.pbit)
 - ☕ **Beverage Dataset:** [starbucks.csv](starbucks.csv)
 - 🌍 **Global Store Dataset:** [directory.csv](directory.csv)
 - 🖼️ **Dashboard Preview:** [View Dashboard](starbucks.jpeg)
