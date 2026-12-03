@@ -86,9 +86,7 @@ This project uses two CSV datasets:
 
 ## 📷 Dashboard Preview
 
-The `starbucks.jpeg` file contains the final dashboard screenshot.
-
-![Starbucks Power BI Dashboard](starbucks.jpeg)
+[![Starbucks Power BI Dashboard](Starbucks_Analysis_DashBoard.png)](Starbucks_Analysis_DashBoard.png)
 
 ## 🚀 Conclusion
 
